@@ -1,0 +1,6 @@
+{
+  "name": "BIS MITRA",
+  "description": "AI-powered predictive compliance assistant for the Bureau of Indian Standards (BIS), CRS/ISI certification workflows, and QCO intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
